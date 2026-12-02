@@ -1,7 +1,7 @@
 (function(){
 "use strict";
-var PARTS=["assets/c00.bin", "assets/c01.bin", "assets/c02.bin"];
-var TOTAL=120618;
+var PARTS=["assets/c00.bin","assets/c01.bin","assets/c02.bin"];
+var TOTAL=120620;
 function run(bytes){
   var txt=new TextDecoder("utf-8").decode(bytes);
   document.open();
@@ -13,7 +13,7 @@ function fail(msg){
 }
 var done=0,pieces=[];
 PARTS.forEach(function(url,i){
-  fetch(url).then(function(res){
+  fetch(url+"?v=2").then(function(res){
     if(!res.ok){throw new Error(url+" HTTP "+res.status);}
     return res.arrayBuffer();
   }).then(function(buf){
