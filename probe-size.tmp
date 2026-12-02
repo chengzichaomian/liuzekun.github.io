@@ -591,3 +591,192 @@ section.sec:first-of-type{border-top:0}
 .pal-list{max-height:min(340px,46vh);overflow:auto;padding:6px}
 .pal-item{
   display:grid;grid-template-columns:58px 1fr auto;gap:12px;align-items:center;
+  padding:9px 11px;border-radius:5px;font-size:12.5px;color:var(--text-2);cursor:pointer;
+}
+.pal-item .hd{font-size:9.5px;letter-spacing:.12em;color:var(--dim-2)}
+.pal-item .tx b{color:var(--text);font-weight:500}
+.pal-item .tx i{font-style:normal;color:var(--dim);margin-left:8px;font-size:11px}
+.pal-item .go{font-size:10px;color:var(--dim-2)}
+.pal-item[aria-selected="true"]{background:rgba(93,240,164,.1);color:var(--text);box-shadow:inset 2px 0 0 var(--accent)}
+.pal-item[aria-selected="true"] .hd,.pal-item[aria-selected="true"] .tx b{color:var(--accent)}
+.pal-empty{padding:22px;text-align:center;color:var(--dim);font-size:12px}
+.pal-foot{display:flex;gap:16px;padding:8px 14px;border-top:1px solid var(--line);font-size:10px;color:var(--dim-2);letter-spacing:.04em}
+.pal-foot b{color:var(--text-2);font-weight:400}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,14px);z-index:100;
+  font-family:var(--mono);font-size:12px;padding:9px 15px;border-radius:5px;
+  background:var(--accent);color:#04120b;font-weight:600;letter-spacing:.03em;
+  opacity:0;pointer-events:none;transition:.3s var(--ease);box-shadow:0 14px 40px -14px rgba(93,240,164,.7);
+}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+
+/* ============================================================
+   RESPONSIVE
+   ============================================================ */
+@media (max-width:1080px){
+  .hero-grid{grid-template-columns:1fr;gap:34px}
+  .term-wrap{max-width:620px}
+  .bio{grid-column:span 12}
+  .stats{grid-column:span 12}
+  .about-grid .timeline-wrap{grid-column:span 12}
+}
+@media (max-width:900px){
+  :root{--rail:0px}
+  .rail{display:none}
+  .top{left:0}
+  .top-nav{display:none}
+  .education,.edu-grid{grid-template-columns:1fr}
+  .skill{grid-template-columns:1fr;gap:10px}
+  .skill .sk-h{flex-direction:row;align-items:baseline;gap:12px;flex-wrap:wrap}
+  .skill .sk-name span{display:inline;margin:0 0 0 4px}
+}
+@media (max-width:720px){
+  body{font-size:14.5px}
+  .top{height:54px;gap:8px;padding:0 16px}
+  .brand .tag{display:none}
+  .kbd-btn{display:none}
+  .hero{padding-top:calc(54px + 28px)}
+  .facts .fact{grid-template-columns:66px 1fr;gap:10px}
+  .job-head{grid-template-columns:auto 1fr;row-gap:10px;padding:16px}
+  .job-r{grid-column:1/-1;flex-direction:row;align-items:center;justify-content:space-between}
+  .job-toggle{display:none}
+  .job-logo{width:38px;height:38px;font-size:14px}
+  .job-inner{padding:0 16px 18px}
+  .proj-date{margin-left:0;width:100%}
+  .cc-line{grid-template-columns:16px 1fr auto;row-gap:2px}
+  .cc-line .lbl{grid-column:2;grid-row:1}
+  .cc-line .val{grid-column:2;grid-row:2;font-size:13px}
+  .cc-line .copy{grid-row:1/3;grid-column:3}
+  .pal-bg{padding-top:8vh}
+  .foot{flex-direction:column;align-items:flex-start;gap:8px}
+  .term-body{min-height:290px;font-size:11.5px}
+  .edu-grid{grid-template-columns:1fr}
+  .tl{grid-template-columns:1fr auto;gap:4px 12px}
+  .tl .yr{grid-row:2}
+  .tl .meta{grid-row:1}
+  .hhide{display:none !important}
+}
+
+/* ---- MOBILE: small-screen typography + touch layout ---- */
+@media (max-width:1080px){
+  .atmo .orb,.atmo .orb2{display:none}
+  .top .brand{min-width:0}
+  .top .brand [data-i18n="brand.name"]{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+}
+@media (max-width:560px){
+  :root{--pad:16px}
+  body{font-size:14px;line-height:1.72}
+  .wrap{padding:0 16px}
+  section.sec{padding:clamp(48px,9vw,72px) 0}
+
+  /* top bar */
+  .top{height:52px;gap:8px;padding:0 14px}
+  .brand{font-size:11.5px;gap:7px;min-width:0}
+  .brand .tag{display:none}
+  .top .lang{padding:2px}
+  .top .lang button{padding:4px 7px;font-size:10.5px}
+  .top .kbd-btn{display:none}
+
+  /* headings */
+  .sec-head{grid-template-columns:1fr;gap:6px;margin-bottom:26px;align-items:start}
+  .sec-num{font-size:10px;letter-spacing:.12em;padding-bottom:0}
+  .sec-title{font-size:clamp(23px,7vw,30px);letter-spacing:-.015em;line-height:1.2}
+  .sec-title .en{font-size:9.5px;letter-spacing:.16em;margin-top:7px;line-height:1.5}
+  .sec-meta{display:none}
+
+  /* hero */
+  .hero{padding-top:calc(52px + 30px);padding-bottom:40px}
+  .hero-grid{gap:30px}
+  .status{font-size:10.5px;padding:5px 11px 5px 9px;margin-bottom:18px;gap:7px;letter-spacing:.02em}
+  .hname{font-size:clamp(42px,15.5vw,60px);line-height:1;gap:.04em}
+  .hname .cap{font-size:9.5px;letter-spacing:.16em;padding-top:.2em;margin-left:.35em;align-self:baseline}
+  .hbar{margin:16px 0 14px}
+  .htag{font-size:16.5px;line-height:1.55;letter-spacing:0;max-width:none}
+  .hsum{font-size:13.2px;line-height:1.82;margin-top:12px}
+  .facts{margin-top:18px}
+  .fact{grid-template-columns:1fr;gap:2px;padding:9px 0}
+  .fact dt{font-size:9.5px;letter-spacing:.12em;color:var(--dim)}
+  .fact dd{font-size:13px;line-height:1.6;word-break:break-word}
+  .fact dd .sep{margin:0 5px}
+  .cta{gap:8px;margin-top:18px}
+  .btn{padding:10px 14px;font-size:11.5px;flex:1 1 auto;justify-content:center;min-width:0}
+  .btn.primary{flex:1 1 100%}
+
+  /* terminal */
+  .term-wrap{max-width:none}
+  .term{border-radius:9px;font-size:10.5px;line-height:1.7}
+  .term-bar{padding:8px 11px}
+  .term-title{font-size:10px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+  .term-body{padding:12px 12px 14px;min-height:0}
+  .term-body .row{word-break:break-word;overflow-wrap:anywhere}
+  .term-foot{font-size:9.5px;gap:6px;flex-wrap:wrap}
+
+  /* marquee */
+  .marquee{padding:10px 0}
+  .marquee::before,.marquee::after{width:36px}
+  .mq-track span{font-size:10.5px;padding:0 12px}
+
+  /* about */
+  .about-grid{gap:14px}
+  .bio .lead{font-size:15.5px;line-height:1.75;margin-bottom:12px}
+  .bio p{font-size:13.6px;line-height:1.88}
+  .bio p+p{margin-top:11px}
+  .timeline-mini{margin-top:20px}
+  .tl{grid-template-columns:1fr auto;gap:2px 10px;padding:10px 0;font-size:12.6px;line-height:1.55}
+  .tl .yr{grid-row:2;grid-column:1;font-size:10.5px}
+  .tl .ev{grid-row:1;grid-column:1/-1}
+  .tl .meta{grid-row:2;grid-column:2;font-size:9.5px}
+  .stats{grid-template-columns:1fr 1fr;gap:1px}
+  .stat{padding:14px 13px}
+  .stat .n{font-size:26px}
+  .stat .l{font-size:9.5px;letter-spacing:.06em;margin-top:7px}
+  .stat .sc{font-size:8.5px;top:8px;right:8px}
+
+  /* skills */
+  .skill{padding:18px 15px;gap:8px}
+  .skill .sk-h{gap:8px 10px}
+  .skill .sk-idx{font-size:9.5px}
+  .skill .sk-name{font-size:16px}
+  .skill .sk-name span{font-size:9.5px}
+  .skill .sk-sub{display:none}
+  .sk-text{font-size:13.2px;line-height:1.85}
+  .tags{gap:5px;margin-top:11px}
+  .tag{font-size:10px;padding:2px 7px}
+
+  /* experience */
+  .exp{gap:12px}
+  .job-head{grid-template-columns:auto 1fr;row-gap:10px;padding:14px 14px 12px}
+  .job-logo{width:36px;height:36px;font-size:13px;border-radius:8px}
+  .job-co{font-size:16px;gap:7px;line-height:1.4}
+  .job-co .role{font-size:9.5px;padding:1px 6px}
+  .job-sub{font-size:12px;line-height:1.6;margin-top:4px}
+  .job-r{grid-column:1/-1;flex-direction:row;align-items:baseline;justify-content:flex-start;gap:10px;flex-wrap:wrap}
+  .job-period{font-size:11.5px}
+  .job-loc{font-size:10px}
+  .job-inner{padding:0 14px 16px}
+  .job-stack{padding:10px 0 14px;gap:5px}
+  .job-stack .lbl{width:100%;margin:0 0 2px}
+  .proj{padding:14px 0}
+  .proj-h{gap:6px 8px;margin-bottom:6px}
+  .proj-name{font-size:14px;line-height:1.45;width:100%}
+  .proj-tag{font-size:8.5px;letter-spacing:.06em;padding:0 5px}
+  .proj-date{font-size:10.5px;margin-left:0;width:100%;color:var(--dim)}
+  .proj-desc{font-size:12.8px;line-height:1.7}
+  .bullets{gap:6px}
+  .bullets li{font-size:13px;line-height:1.78;padding-left:14px}
+  .proj-flow{gap:4px;font-size:9.5px}
+  .proj-flow span{padding:2px 6px}
+  .metric{white-space:normal}
+  .job-note{font-size:12.4px}
+
+  /* education */
+  .edu-grid{gap:12px}
+  .card{padding:16px 15px}
+  .card .ck{font-size:9.5px;margin-bottom:12px}
+  .edu-school{font-size:18px;gap:6px}
+  .edu-school .en{font-size:10px}
+  .edu-line{font-size:10.5px;gap:6px;margin-top:10px}
+  .edu-line span{padding:2px 7px}
+  .edu-meta{font-size:12.8px;ma
