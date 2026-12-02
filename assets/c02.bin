@@ -1,0 +1,21 @@
+);
+
+  // re-run reveal observation if something lazy-loads
+  window.addEventListener("load", ()=>{ observeReveals(); });
+
+  const toTop = document.getElementById("toTop");
+  if (toTop) toTop.addEventListener("click", e=>{ e.preventDefault(); window.scrollTo({top:0, behavior: prefersReduced?"auto":"smooth"}); });
+
+  const hname = document.getElementById("hname");
+  if (hname) hname.addEventListener("click", ()=>{
+    const el = hname.querySelector(".cap");
+    if (!el) return;
+    el.style.color = "var(--accent)";
+    setTimeout(()=>{ el.style.color = ""; }, 500);
+  });
+}
+init();
+})();
+</script>
+</body>
+</html>
