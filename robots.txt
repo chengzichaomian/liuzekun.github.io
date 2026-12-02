@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+
+# 联系方式为脱敏展示，爬虫扫描源码无法获取完整手机号 / 邮箱
+User-agent: Bytespider
+Disallow: /
+
+User-agent: PetalBot
+Disallow: /
+
+Sitemap: https://chengzichaomian.github.io/liuzekun.github.io/sitemap.xml
