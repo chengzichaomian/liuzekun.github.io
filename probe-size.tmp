@@ -944,4 +944,128 @@ section.sec:first-of-type{border-top:0}
           <span class="term-title">zekun@huawei: <b data-i18n="term.title">~</b></span>
           <span class="term-badge">ZSH</span>
         </div>
-  
+        <div class="term-body" id="termBody" aria-live="polite"></div>
+        <div class="term-foot">
+          <span><b>shell</b> zsh 5.9 · <b>session</b> <span id="sessId">a3f9</span></span>
+          <span id="termClock" class="mono">--:--:--</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true">
+  <div class="mq-track" id="mqTrack"></div>
+</div>
+
+<!-- ============ ABOUT ============ -->
+<section class="sec wrap" id="about">
+  <div class="sec-head" data-reveal>
+    <div class="sec-num">01 · ABOUT</div>
+    <h2 class="sec-title"><span data-i18n="about.title">从项目现场，到代码现场</span><span class="en" data-i18n="about.sub">six years of delivery, then a compiler</span></h2>
+    <div class="sec-meta">// whoami --verbose</div>
+  </div>
+
+  <div class="about-grid">
+    <div class="bio" data-reveal>
+      <p class="lead" data-i18n-html="about.lead">6 年地产项目管理经验后，2024 年系统转型软件开发，加入<mark>华为</mark>从事 Java 后端与 AI 应用开发。</p>
+      <p data-i18n="about.p1">在华为，我负责企业级业务平台、微服务与 AI 应用模块的研发：既做架构设计与性能优化，也做 iOS SDK 底层开发与前端联调。目前主导 isoft 测试管理平台的 AI 辅助用例生成与 AI 自动评审模块，把「文档解析 → 用例生成 → AI 评审 → 问题导出」串成闭环。</p>
+      <p data-i18n="about.p2">复合背景带来的不是「跨行」标签，而是更强的需求理解、跨团队协作与交付把控：知道系统要服务于谁、卡点在哪、怎么在版本截止前把复杂问题拆小并上线。</p>
+      <div class="timeline-wrap">
+        <div class="timeline-mini">
+          <div class="tl"><span class="yr">2013 — 2017</span><span class="ev" data-i18n="about.t1.e">浙江大学 · 本科 · 动物医学</span><span class="meta">edu</span></div>
+          <div class="tl"><span class="yr">2017 — 2023</span><span class="ev" data-i18n-html="about.t2.e">恒大地产 · 项目营销管理</span><span class="meta">pm</span></div>
+          <div class="tl"><span class="yr">2024 — now</span><span class="ev" data-i18n-html="about.t3.e"><b>华为技术有限公司</b> · 全栈工程师</span><span class="meta">dev</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="stats" data-reveal data-delay="80">
+      <div class="stat">
+        <span class="sc">[01]</span>
+        <div class="n"><span data-count="450" data-suffix="+">0</span></div>
+        <div class="l" data-i18n="st1">合并请求 MR</div>
+      </div>
+      <div class="stat">
+        <span class="sc">[02]</span>
+        <div class="n"><span data-count="3" data-suffix="w+">0</span></div>
+        <div class="l" data-i18n="st2">有效代码行</div>
+      </div>
+      <div class="stat">
+        <span class="sc">[03]</span>
+        <div class="n"><span data-count="13">0</span></div>
+        <div class="l" data-i18n="st3">微服务模块架构</div>
+      </div>
+      <div class="stat">
+        <span class="sc">[04]</span>
+        <div class="n"><span data-count="60" data-suffix="%">0</span><i>↑</i></div>
+        <div class="l" data-i18n="st4">查询耗时下降</div>
+      </div>
+      <div class="stat">
+        <span class="sc">[05]</span>
+        <div class="n"><span data-count="182">0</span></div>
+        <div class="l" data-i18n="st5">闭环业务单</div>
+      </div>
+      <div class="stat">
+        <span class="sc">[06]</span>
+        <div class="n"><span data-count="22">0</span></div>
+        <div class="l" data-i18n="st6">技术方案 / 沉淀文档</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SKILLS ============ -->
+<section class="sec wrap" id="skills">
+  <div class="sec-head" data-reveal>
+    <div class="sec-num">02 · STACK</div>
+    <h2 class="sec-title"><span data-i18n="skills.title">技术栈</span><span class="en" data-i18n="skills.sub">what i build with</span></h2>
+    <div class="sec-meta">// cat ~/.zshrc | grep alias</div>
+  </div>
+
+  <div class="skills">
+    <div class="skill" data-reveal>
+      <div class="sk-h">
+        <span class="sk-idx">01</span>
+        <div class="sk-name"><span data-i18n="sk1.n">后端 & Java</span><span data-i18n="sk1.en">Backend & Java</span></div>
+        <span class="sk-sub">// JVM · microservices</span>
+      </div>
+      <div>
+        <p class="sk-text" data-i18n-html="sk1.t">精通 <strong>Java 21</strong>（JVM、多线程并发、面向对象设计）；熟练 Spring Boot / Spring Cloud 微服务体系；精通 <strong>MySQL / GaussDB / MariaDB / PostgreSQL</strong>，具备数据库建模、SQL 优化、读写分离实战经验；掌握状态机、DDD、Clean Code、MVC 架构思想。</p>
+        <div class="tags"><span class="tag hot">Java 21</span><span class="tag">JVM</span><span class="tag">并发编程</span><span class="tag">Spring Boot</span><span class="tag">Spring Cloud</span><span class="tag">MyBatis</span><span class="tag">GaussDB</span><span class="tag">MySQL</span><span class="tag">PostgreSQL</span><span class="tag">DDD</span><span class="tag">状态机</span></div>
+      </div>
+    </div>
+
+    <div class="skill" data-reveal>
+      <div class="sk-h">
+        <span class="sk-idx">02</span>
+        <div class="sk-name"><span data-i18n="sk2.n">AI 应用工程</span><span data-i18n="sk2.en">LLM Application</span></div>
+        <span class="sk-sub">// rag · agent</span>
+      </div>
+      <div>
+        <p class="sk-text" data-i18n-html="sk2.t">精通 LLM 应用全链路开发；熟练 Prompt 工程、结构化输出、流式接口、<strong>Function Calling</strong>；具备 RAG 完整落地经验：文档切片、Embedding、向量检索、关键词混合召回、Rerank、效果评估调优；掌握 Agent 工程化，实现 ReAct、工具契约、状态机、记忆管理、失败重试、<strong>Multi-Agent（Planner / Worker / Reviewer）</strong>协作；了解 Transformer 原理、KV Cache、模型量化、推理限流。</p>
+        <div class="tags"><span class="tag hot">RAG</span><span class="tag hot">Multi-Agent</span><span class="tag">Prompt 工程</span><span class="tag">Function Calling</span><span class="tag">向量检索</span><span class="tag">Hybrid Recall</span><span class="tag">Rerank</span><span class="tag">ReAct</span><span class="tag">流式输出</span><span class="tag">KV Cache</span></div>
+      </div>
+    </div>
+
+    <div class="skill" data-reveal>
+      <div class="sk-h">
+        <span class="sk-idx">03</span>
+        <div class="sk-name"><span data-i18n="sk3.n">中间件 & 基础设施</span><span data-i18n="sk3.en">Middleware & Infra</span></div>
+        <span class="sk-sub">// ops · perf</span>
+      </div>
+      <div>
+        <p class="sk-text" data-i18n-html="sk3.t">Redis、消息队列、Elasticsearch；Docker、K8s、Linux；CI/CD、Git、Maven；擅长<strong>高并发场景性能调优</strong>、缓存设计、分布式问题排查。</p>
+        <div class="tags"><span class="tag">Redis</span><span class="tag">消息队列</span><span class="tag">Elasticsearch</span><span class="tag">Docker</span><span class="tag">K8s</span><span class="tag">Linux</span><span class="tag">CI/CD</span><span class="tag">Maven</span><span class="tag">性能调优</span></div>
+      </div>
+    </div>
+
+    <div class="skill" data-reveal>
+      <div class="sk-h">
+        <span class="sk-idx">04</span>
+        <div class="sk-name"><span data-i18n="sk4.n">其他开发能力</span><span data-i18n="sk4.en">Additional</span></div>
+        <span class="sk-sub">// ios · web · craft</span>
+      </div>
+      <div>
+        <p class="sk-text" data-i18n-html="sk4.t">具备 <strong>Objective-C / Swift iOS SDK、Runtime 引擎开发</strong>经验；熟悉 Vue / Angular / TypeScript，可独立完成前后端联调；熟练脚本开发；擅长技术方案撰写、单元测试、代码治理。</p>
+        <div class="tags"><sp
