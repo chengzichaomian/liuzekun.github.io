@@ -13,10 +13,10 @@
 <meta name="subject" content="Java 后端 / AI 应用后端工程师简历">
 <meta name="rating" content="general">
 <meta name="format-detection" content="telephone=no,email=no,address=no">
-<link rel="canonical" href="https://18751884863-lzk.github.io/resume/">
-<link rel="alternate" hreflang="zh-CN" href="https://18751884863-lzk.github.io/resume/">
-<link rel="alternate" hreflang="en" href="https://18751884863-lzk.github.io/resume/">
-<link rel="alternate" hreflang="x-default" href="https://18751884863-lzk.github.io/resume/">
+<link rel="canonical" href="https://chengzichaomian.github.io/liuzekun.github.io/">
+<link rel="alternate" hreflang="zh-CN" href="https://chengzichaomian.github.io/liuzekun.github.io/">
+<link rel="alternate" hreflang="en" href="https://chengzichaomian.github.io/liuzekun.github.io/">
+<link rel="alternate" hreflang="x-default" href="https://chengzichaomian.github.io/liuzekun.github.io/">
 
 <!-- Open Graph (WeChat / LinkedIn / Slack / iMessage / Facebook) -->
 <meta property="og:site_name" content="刘泽坤 · Liu Zekun">
@@ -25,8 +25,8 @@
 <meta property="og:type" content="profile">
 <meta property="og:title" content="刘泽坤 · Java / AI 应用后端工程师">
 <meta property="og:description" content="3 年研发 + 6 年项目管理｜华为全栈工程师｜微服务架构 · RAG / Multi-Agent 工程化">
-<meta property="og:url" content="https://18751884863-lzk.github.io/resume/">
-<meta property="og:image" content="https://18751884863-lzk.github.io/resume/og-card.svg">
+<meta property="og:url" content="https://chengzichaomian.github.io/liuzekun.github.io/">
+<meta property="og:image" content="https://chengzichaomian.github.io/liuzekun.github.io/og-card.svg">
 <meta property="og:image:type" content="image/svg+xml">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -39,7 +39,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="刘泽坤 · Java / AI 应用后端工程师">
 <meta name="twitter:description" content="3 年研发 + 6 年项目管理｜华为全栈工程师｜微服务架构 · RAG / Multi-Agent 工程化">
-<meta name="twitter:image" content="https://18751884863-lzk.github.io/resume/og-card.svg">
+<meta name="twitter:image" content="https://chengzichaomian.github.io/liuzekun.github.io/og-card.svg">
 <meta name="twitter:image:alt" content="刘泽坤 · Java / AI 应用后端工程师简历封面">
 
 <!-- 结构化数据：让搜索引擎 / 招聘方直接解析出你是谁、会什么 -->
@@ -49,8 +49,8 @@
   "@type": "Person",
   "name": "刘泽坤",
   "alternateName": "Liu Zekun",
-  "url": "https://18751884863-lzk.github.io/resume/",
-  "image": "https://18751884863-lzk.github.io/resume/og-card.svg",
+  "url": "https://chengzichaomian.github.io/liuzekun.github.io/",
+  "image": "https://chengzichaomian.github.io/liuzekun.github.io/og-card.svg",
   "jobTitle": "Java 后端 / AI 应用后端工程师",
   "description": "Java 后端与 AI 应用后端工程师，华为全栈工程师。3 年研发 + 6 年项目管理经验，专注微服务架构与 RAG / Multi-Agent 工程化落地。",
   "worksFor": { "@type": "Organization", "name": "华为技术有限公司" },
@@ -1067,5 +1067,4 @@ section.sec:first-of-type{border-top:0}
         <span class="sk-sub">// ios · web · craft</span>
       </div>
       <div>
-        <p class="sk-text" data-i18n-html="sk4.t">具备 <strong>Objective-C / Swift iOS SDK、Runtime 引擎开发</strong>经验；熟悉 Vue / Angular / TypeScript，可独立完成前后端联调；熟练脚本开发；擅长技术方案撰写、单元测试、代码治理。</p>
-        <div class="tags"><sp
+        <p class="sk-text" data-i18n-html="sk4.t">具备 <strong>Objective-C / Swift iOS SDK、Runtime 引擎开发</strong>经验；熟悉 Vue / Angular / TypeScript，可独立完成前后端联调；熟�
