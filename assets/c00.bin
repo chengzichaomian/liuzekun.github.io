@@ -481,5 +481,4 @@ section.sec:first-of-type{border-top:0}
 
 /* ============================================================
    EDUCATION + CURRENT FOCUS
-   ============================================================ */
-.edu-grid{display:grid;grid-template-columns:
+   =================================
