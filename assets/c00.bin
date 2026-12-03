@@ -481,4 +481,10 @@ section.sec:first-of-type{border-top:0}
 
 /* ============================================================
    EDUCATION + CURRENT FOCUS
-   =================================
+   ============================================================ */
+.edu-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(14px,2vw,20px)}
+.card{border:1px solid var(--line);background:var(--surface);padding:clamp(18px,2.6vw,28px);position:relative;transition:border-color .35s}
+.card:hover{border-color:var(--line-2)}
+.card .ck{font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;color:var(--dim);margin-bottom:16px;display:flex;align-items:center;gap:8px}
+.card .ck::before{content:"";width:14px;height:1px;background:var(--accent)}
+.edu-school{font-size:clamp(19px,2
