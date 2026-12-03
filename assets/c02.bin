@@ -1,4 +1,6 @@
-an><span data-i18n="sk1.en">Backend & Java</span></div>
+h">
+        <span class="sk-idx">01</span>
+        <div class="sk-name"><span data-i18n="sk1.n">后端 & Java</span><span data-i18n="sk1.en">Backend & Java</span></div>
         <span class="sk-sub">// JVM · microservices</span>
       </div>
       <div>
@@ -239,7 +241,7 @@ an><span data-i18n="sk1.en">Backend & Java</span></div>
         <div class="cc-line">
           <span class="arw">›</span>
           <span class="lbl" data-i18n="cc.k4">期望薪资</span>
-          <span class="val"><span class="metric">26K — 40K</span></span>
+          <span class="val" data-i18n="cc.v4">面议</span>
           <span></span>
         </div>
       </div>
@@ -300,14 +302,14 @@ const I18N = {
     "pal.hint":"命令","pal.placeholder":"输入命令…","pal.empty":"无匹配项","pal.copy":"复制到剪贴板",
     "pal.helpA":"切换为英文 / Switch to English","pal.helpB":"切换为中文 / Switch to Chinese",
     "now":"至今",
-    "hero.status.b":"在职 · 看机会","hero.status.t":"｜期望 26K–40K",
+    "hero.status.b":"在职 · 看机会",
     "hero.role1":"Java 后端 / AI 应用后端工程师","hero.role2":"3 年研发 + 6 年项目管理","hero.role3":"，把复杂需求交付成可运维的系统。",
     "hero.sum":"华为全栈工程师：13 个微服务模块的架构落地，百万级用例树查询提速 60%+，RAG + Multi-Agent 驱动的用例生成闭环。浙大本科，6 年地产项目管理转研发。",
     "hero.f1.k":"意向岗位","hero.f1.v":"Java 后端 / AI 应用后端","hero.f1.v2":"企业级后端 · LLM 应用 · 微服务",
     "hero.f2.k":"学历","hero.f2.v":"浙江大学 · 本科","hero.f2.v2":"985 · QS TOP50",
     "hero.f3.k":"英语","hero.f4.k":"BASE","hero.f4.v":"南京 · 可远程沟通",
     "hero.cta1":"联系我","hero.cta2":"查看项目","hero.cta3":"显示 / 复制手机号",
-    "term.title":"~","term.copied":"已复制","term.loc":"· 期望 26K–40K","term.mail":"· 在职看机会",
+    "term.title":"~","term.copied":"已复制",
     "about.title":"从项目现场，到代码现场","about.sub":"six years of delivery, then a compiler",
     "about.lead":"6 年地产项目管理经验后，2024 年系统转型软件开发，加入<mark>华为</mark>从事 Java 后端与 AI 应用开发。",
     "about.p1":"在华为，我负责企业级业务平台、微服务与 AI 应用模块的研发：既做架构设计与性能优化，也做 iOS SDK 底层开发与前端联调。目前主导 isoft 测试管理平台的 AI 辅助用例生成与 AI 自动评审模块，把「文档解析 → 用例生成 → AI 评审 → 问题导出」串成闭环。",
@@ -361,7 +363,7 @@ const I18N = {
     "ct.sub":"Java 后端 / AI 应用后端岗位均可沟通。在职看机会，通常 1 个工作日内回复。",
     "cc.ready":"connection ready","cc.copy":"复制","cc.copied":"已复制","tel.show":"显示","tel.copied":"已复制","tel.mask":"已脱敏 · 防爬取",
     "cc.k3":"求职意向","cc.v3":"Java 后端 / AI 应用后端 · 企业级后端 · LLM 应用 · RAG / Agent · 微服务架构",
-    "cc.k4":"期望薪资",
+    "cc.k4":"期望薪资","cc.v4":"面议",
     "ct.mail":"发邮件给我","ct.call":"拨打电话","ct.avail":"UTC+8 · Asia/Shanghai",
     "foot.top":"回到顶部",
     "toast.copied":"已复制到剪贴板",
@@ -373,14 +375,14 @@ const I18N = {
     "pal.hint":"cmd","pal.placeholder":"Type a command…","pal.empty":"No matches","pal.copy":"Copy to clipboard",
     "pal.helpA":"Switch to English / 切换英文","pal.helpB":"Switch to Chinese / 切换中文",
     "now":"Present",
-    "hero.status.b":"Employed · Open to offers","hero.status.t":"｜26K–40K expected",
+    "hero.status.b":"Employed · Open to offers",
     "hero.role1":"Java Backend / AI Application Backend Engineer","hero.role2":"3 yrs engineering + 6 yrs project management","hero.role3":" — shipping complex requirements as operable systems.",
     "hero.sum":"Full-stack engineer at Huawei: architected 13 microservice modules, cut million-node query latency by 60%+, and built a RAG + Multi-Agent pipeline for test-case generation. ZJU graduate; moved from 6 years of real-estate project management into software.",
     "hero.f1.k":"TARGET","hero.f1.v":"Java Backend / AI Application Backend","hero.f1.v2":"Enterprise backend · LLM apps · Microservices",
     "hero.f2.k":"EDUCATION","hero.f2.v":"Zhejiang University · B.Sc.","hero.f2.v2":"985 · QS TOP50",
     "hero.f3.k":"ENGLISH","hero.f4.k":"BASE","hero.f4.v":"Nanjing · open to remote discussion",
     "hero.cta1":"Get in touch","hero.cta2":"View experience","hero.cta3":"Reveal / copy mobile",
-    "term.title":"~","term.copied":"copied","term.loc":"· 26K–40K expected","term.mail":"· open to offers",
+    "term.title":"~","term.copied":"copied",
     "about.title":"From the project site to the code site","about.sub":"six years of delivery, then a compiler",
     "about.lead":"After 6 years in real-estate project management, I moved into software engineering in 2024 and joined <mark>Huawei</mark> as a Java backend and AI application developer.",
     "about.p1":"At Huawei I build enterprise business platforms, microservices and AI application modules — architecture and performance tuning on one side, iOS SDK internals and front-end integration on the other. I currently lead the AI-assisted test-case generation and AI auto-review modules on the isoft test management platform, wiring \"document parsing → case generation → AI review → issue export\" into one closed loop.",
@@ -405,4 +407,4 @@ const I18N = {
     "p1.name":"isoft Test Management Platform","p1.tag":"FLAGSHIP",
     "p1.desc":"Enterprise test lifecycle management platform serving multiple Huawei telecom product lines; microservice architecture handling tens of thousands of test business records per day.",
     "p1.b1":"<b>Architecture:</b> Built <em>13 microservice modules</em> on Spring Cloud (Eureka / Config / OpenFeign) with Java 21 + MyBatis + GaussDB / MariaDB across test-case, defect and report business domains; built an XML-driven state-machine defect workflow engine and two-way defect sync with external DTS / iCare systems.",
-    "p1.b2":"<b>AI application (RAG + Multi-Agent):</b> Independently designed the AI-assisted test-case generation module; au
+    "p1.b2":"<b>AI application (RAG + Multi-Agent):</b> Independently designed the AI-assisted test-case generatio
