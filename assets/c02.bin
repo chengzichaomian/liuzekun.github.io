@@ -1,12 +1,4 @@
-
-    <div class="sec-meta">// cat ~/.zshrc | grep alias</div>
-  </div>
-
-  <div class="skills">
-    <div class="skill" data-reveal>
-      <div class="sk-h">
-        <span class="sk-idx">01</span>
-        <div class="sk-name"><span data-i18n="sk1.n">后端 & Java</span><span data-i18n="sk1.en">Backend & Java</span></div>
+k1.n">后端 & Java</span><span data-i18n="sk1.en">Backend & Java</span></div>
         <span class="sk-sub">// JVM · microservices</span>
       </div>
       <div>
@@ -216,7 +208,7 @@
 <section class="sec contact wrap" id="contact">
   <div class="contact-in">
     <div class="contact-k" data-reveal><span data-i18n="ct.k">OPEN TO OPPORTUNITIES</span></div>
-    <h2 data-reveal data-i18n-html="ct.title">找一位能<b>把事做成</b>的后端？<br>我们聊聊。</h2>
+    <h2 data-reveal data-i18n-html="ct.title">找一位能<b>把事做成</b>的研发工程师？<br>我们聊聊。</h2>
     <p class="contact-sub" data-reveal data-delay="60" data-i18n="ct.sub">Java 后端 / AI 应用后端岗位均可沟通。在职看机会，通常 1 个工作日内回复。</p>
 
     <div class="cc" data-reveal data-delay="100">
@@ -250,10 +242,10 @@
 
     <div class="actionbar">
       <div class="cta" style="margin:0">
-        <a class="btn primary" href="#" id="mailCta" data-p="1875:1884:863" data-at="163.com" rel="nofollow">
+        <button class="btn primary" type="button" id="mailCta" data-p="1875:1884:863" data-at="163.com">
           <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16v12H4z"/><path d="m4 7 8 6 8-6"/></svg>
           <span data-i18n="ct.mail">发邮件给我</span>
-        </a>
+        </button>
         <button class="btn" type="button" id="callBtn" data-p="1751:1247:04" data-prefix="+86">
           <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3h3l2 5-2 1a11 11 0 0 0 6 6l1-2 5 2v3a2 2 0 0 1-2 2A17 17 0 0 1 4 5a2 2 0 0 1 2-2z"/></svg>
           <span data-i18n="ct.call">拨打电话</span>
@@ -272,6 +264,11 @@
   </div>
 </section>
 </main>
+
+<button class="to-top" type="button" id="toTopFloat" data-i18n-aria="foot.top" aria-label="回到顶部">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M12 19V5"/><path d="m5 12 7-7 7 7"/></svg>
+  <span data-i18n="foot.top">回到顶部</span>
+</button>
 
 <!-- ============ COMMAND PALETTE ============ -->
 <div class="pal-bg" id="pal" hidden>
@@ -302,12 +299,12 @@ const I18N = {
     "pal.hint":"命令","pal.placeholder":"输入命令…","pal.empty":"无匹配项","pal.copy":"复制到剪贴板",
     "pal.helpA":"切换为英文 / Switch to English","pal.helpB":"切换为中文 / Switch to Chinese",
     "now":"至今",
-    "hero.status.b":"在职 · 看机会",
+
     "hero.role1":"Java 后端 / AI 应用后端工程师","hero.role2":"3 年研发 + 6 年项目管理","hero.role3":"，把复杂需求交付成可运维的系统。",
-    "hero.sum":"华为全栈工程师：13 个微服务模块的架构落地，百万级用例树查询提速 60%+，RAG + Multi-Agent 驱动的用例生成闭环。浙大本科，6 年地产项目管理转研发。",
+    "hero.sum":"浙大本科，6 年地产项目管理转研发。",
     "hero.f1.k":"意向岗位","hero.f1.v":"Java 后端 / AI 应用后端","hero.f1.v2":"企业级后端 · LLM 应用 · 微服务",
     "hero.f2.k":"学历","hero.f2.v":"浙江大学 · 本科","hero.f2.v2":"985 · QS TOP50",
-    "hero.f3.k":"英语","hero.f4.k":"BASE","hero.f4.v":"南京 · 可远程沟通",
+    "hero.f3.k":"英语","hero.f5.k":"出生年月","hero.f4.k":"BASE","hero.f4.v":"南京 · 可远程沟通",
     "hero.cta1":"联系我","hero.cta2":"查看项目","hero.cta3":"显示 / 复制手机号",
     "term.title":"~","term.copied":"已复制",
     "about.title":"从项目现场，到代码现场","about.sub":"six years of delivery, then a compiler",
@@ -359,11 +356,12 @@ const I18N = {
     "edu.note":"985 高校 · QS TOP50。理科训练与项目实战并行，跨领域学习能力是转型研发的基础。",
     "edu.langNote":"可流畅阅读英文技术文档，具备英文技术沟通能力。",
     "ct.k":"OPEN TO OPPORTUNITIES",
-    "ct.title":"找一位能<b>把事做成</b>的后端？<br>我们聊聊。",
+    "ct.title":"找一位能<b>把事做成</b>的研发工程师？<br>我们聊聊。",
     "ct.sub":"Java 后端 / AI 应用后端岗位均可沟通。在职看机会，通常 1 个工作日内回复。",
     "cc.ready":"connection ready","cc.copy":"复制","cc.copied":"已复制","tel.show":"显示","tel.copied":"已复制","tel.mask":"已脱敏 · 防爬取",
     "cc.k3":"求职意向","cc.v3":"Java 后端 / AI 应用后端 · 企业级后端 · LLM 应用 · RAG / Agent · 微服务架构",
     "ct.mail":"发邮件给我","ct.call":"拨打电话","ct.avail":"UTC+8 · Asia/Shanghai",
+    "ct.mailto":"正在打开邮件客户端","ct.mailcopy":"邮箱已复制",
     "foot.top":"回到顶部",
     "toast.copied":"已复制到剪贴板",
     "hero.f2.full":"浙江大学 · 本科"
@@ -374,12 +372,11 @@ const I18N = {
     "pal.hint":"cmd","pal.placeholder":"Type a command…","pal.empty":"No matches","pal.copy":"Copy to clipboard",
     "pal.helpA":"Switch to English / 切换英文","pal.helpB":"Switch to Chinese / 切换中文",
     "now":"Present",
-    "hero.status.b":"Employed · Open to offers",
     "hero.role1":"Java Backend / AI Application Backend Engineer","hero.role2":"3 yrs engineering + 6 yrs project management","hero.role3":" — shipping complex requirements as operable systems.",
-    "hero.sum":"Full-stack engineer at Huawei: architected 13 microservice modules, cut million-node query latency by 60%+, and built a RAG + Multi-Agent pipeline for test-case generation. ZJU graduate; moved from 6 years of real-estate project management into software.",
+    "hero.sum":"ZJU graduate; moved from 6 years of real-estate project management into software.",
     "hero.f1.k":"TARGET","hero.f1.v":"Java Backend / AI Application Backend","hero.f1.v2":"Enterprise backend · LLM apps · Microservices",
     "hero.f2.k":"EDUCATION","hero.f2.v":"Zhejiang University · B.Sc.","hero.f2.v2":"985 · QS TOP50",
-    "hero.f3.k":"ENGLISH","hero.f4.k":"BASE","hero.f4.v":"Nanjing · open to remote discussion",
+    "hero.f3.k":"ENGLISH","hero.f5.k":"BORN","hero.f4.k":"BASE","hero.f4.v":"Nanjing · open to remote discussion",
     "hero.cta1":"Get in touch","hero.cta2":"View experience","hero.cta3":"Reveal / copy mobile",
     "term.title":"~","term.copied":"copied",
     "about.title":"From the project site to the code site","about.sub":"six years of delivery, then a compiler",
@@ -406,4 +403,6 @@ const I18N = {
     "p1.name":"isoft Test Management Platform","p1.tag":"FLAGSHIP",
     "p1.desc":"Enterprise test lifecycle management platform serving multiple Huawei telecom product lines; microservice architecture handling tens of thousands of test business records per day.",
     "p1.b1":"<b>Architecture:</b> Built <em>13 microservice modules</em> on Spring Cloud (Eureka / Config / OpenFeign) with Java 21 + MyBatis + GaussDB / MariaDB across test-case, defect and report business domains; built an XML-driven state-machine defect workflow engine and two-way defect sync with external DTS / iCare systems.",
-    "p1.b2":"<b>AI application (RAG + Multi-Agent):</b> Independently designed the AI-assisted test-case generation module; authored struct
+    "p1.b2":"<b>AI application (RAG + Multi-Agent):</b> Independently designed the AI-assisted test-case generation module; authored structured prompts and orchestrated toolchains via Function Calling; built the RAG knowledge base (chunking, embedding, vector store) with vector + keyword hybrid recall and Rerank to raise retrieval precision; used a Planner / Worker multi-agent architecture for test-point extraction and automatic case generation with built-in validation and failure recovery. Led both the AI case-generation and AI auto-review modules into one closed loop.",
+    "p1.b3":"<b>Performance:</b> For million-node test-case tree queries, designed a dual-mode ES lazy-load + MySQL fallback strategy with Redis cache and CountDownLatch concurrency control — query latency down <span class=\"metric\">60%+</span>.",
+    "p1.b4":"<b>Async repor
