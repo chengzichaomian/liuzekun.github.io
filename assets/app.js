@@ -1,7 +1,7 @@
 (function(){
 "use strict";
 var PARTS=["assets/c00.bin", "assets/c01.bin", "assets/c02.bin", "assets/c03.bin"];
-var TOTAL=123014;
+var TOTAL=122683;
 function run(bytes){
   var txt=new TextDecoder("utf-8").decode(bytes);
   document.open();
