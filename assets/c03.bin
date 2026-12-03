@@ -1,4 +1,4 @@
-n module; authored structured prompts and orchestrated toolchains via Function Calling; built the RAG knowledge base (chunking, embedding, vector store) with vector + keyword hybrid recall and Rerank to raise retrieval precision; used a Planner / Worker multi-agent architecture for test-point extraction and automatic case generation with built-in validation and failure recovery. Led both the AI case-generation and AI auto-review modules into one closed loop.",
+ured prompts and orchestrated toolchains via Function Calling; built the RAG knowledge base (chunking, embedding, vector store) with vector + keyword hybrid recall and Rerank to raise retrieval precision; used a Planner / Worker multi-agent architecture for test-point extraction and automatic case generation with built-in validation and failure recovery. Led both the AI case-generation and AI auto-review modules into one closed loop.",
     "p1.b3":"<b>Performance:</b> For million-node test-case tree queries, designed a dual-mode ES lazy-load + MySQL fallback strategy with Redis cache and CountDownLatch concurrency control — query latency down <span class=\"metric\">60%+</span>.",
     "p1.b4":"<b>Async reporting:</b> Built asynchronous HTML / Excel / PDF / Word report generation with business-domain-isolated thread pools for stability under load.",
     "p1.b5":"<b>Front-end collaboration:</b> Built the admin console on Angular 20 + ng-zorro integrating bpmn-js workflows, Monaco Editor and ECharts.",
@@ -27,7 +27,6 @@ n module; authored structured prompts and orchestrated toolchains via Function C
     "ct.sub":"Open to Java backend / AI application backend roles. Currently employed and evaluating offers; usually replies within one business day.",
     "cc.ready":"connection ready","cc.copy":"copy","cc.copied":"copied","tel.show":"reveal","tel.copied":"copied","tel.mask":"masked · anti-scrape",
     "cc.k3":"TARGET ROLE","cc.v3":"Java Backend / AI Application Backend · Enterprise backend · LLM apps · RAG / Agent · Microservices",
-    "cc.k4":"EXPECTED SALARY","cc.v4":"Negotiable",
     "ct.mail":"Email me","ct.call":"Call me","ct.avail":"UTC+8 · Asia/Shanghai",
     "foot.top":"Back to top",
     "toast.copied":"Copied to clipboard",
