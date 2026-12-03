@@ -1,10 +1,4 @@
-=========================== */
-.edu-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(14px,2vw,20px)}
-.card{border:1px solid var(--line);background:var(--surface);padding:clamp(18px,2.6vw,28px);position:relative;transition:border-color .35s}
-.card:hover{border-color:var(--line-2)}
-.card .ck{font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;color:var(--dim);margin-bottom:16px;display:flex;align-items:center;gap:8px}
-.card .ck::before{content:"";width:14px;height:1px;background:var(--accent)}
-.edu-school{font-size:clamp(19px,2.2vw,23px);font-weight:500;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.2vw,23px);font-weight:500;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
 .edu-school .en{font-family:var(--mono);font-size:11px;color:var(--dim);letter-spacing:.04em;font-weight:400}
 .edu-line{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;font-family:var(--mono);font-size:11.5px;color:var(--text-2)}
 .edu-line span{border:1px solid var(--line-2);border-radius:3px;padding:2px 8px}
@@ -93,6 +87,23 @@
 }
 .foot a{color:var(--dim);transition:color .2s}
 .foot a:hover{color:var(--accent)}
+
+/* ---- back to top ---- */
+.to-top{
+  position:fixed;z-index:60;right:clamp(16px,3vw,34px);bottom:clamp(16px,3vw,30px);
+  display:inline-flex;align-items:center;gap:8px;padding:9px 14px 9px 11px;
+  border:1px solid var(--line-2);border-radius:100px;
+  background:rgba(8,12,15,.86);color:var(--text-2);
+  -webkit-backdrop-filter:blur(12px) saturate(1.2);backdrop-filter:blur(12px) saturate(1.2);
+  font-family:var(--mono);font-size:11px;letter-spacing:.06em;
+  box-shadow:0 16px 40px -22px #000;
+  opacity:0;transform:translateY(12px) scale(.96);pointer-events:none;
+  transition:opacity .3s var(--ease),transform .3s var(--ease),border-color .25s,color .25s,background .25s;
+}
+.to-top svg{width:13px;height:13px;flex-shrink:0;transition:transform .25s var(--ease)}
+.to-top.on{opacity:1;transform:none;pointer-events:auto}
+.to-top:hover{border-color:rgba(93,240,164,.5);color:var(--accent);background:rgba(12,20,22,.94)}
+.to-top:hover svg{transform:translateY(-2px)}
 
 /* ============================================================
    COMMAND PALETTE
@@ -414,11 +425,6 @@
 <section class="hero wrap" id="hero">
   <div class="hero-grid">
     <div class="hero-left">
-      <div class="status" data-reveal data-delay="0">
-        <span class="led" aria-hidden="true"></span>
-        <b data-i18n="hero.status.b">在职 · 看机会</b>
-      </div>
-
       <h1 class="hname" id="hname" aria-label="刘泽坤 Liu Zekun">
         <span class="sr-name"><span class="ch">刘</span><span class="ch">泽</span><span class="ch">坤</span></span>
         <span class="cap" id="hnameCap">Liu Zekun</span>
@@ -431,7 +437,7 @@
         <span data-i18n="hero.role3">，把复杂需求交付成可运维的系统。</span>
       </p>
       <p class="hsum" data-reveal data-delay="120" data-i18n="hero.sum">
-        华为全栈工程师：13 个微服务模块的架构落地，百万级用例树查询提速 60%+，RAG + Multi-Agent 驱动的用例生成闭环。浙大本科，6 年地产项目管理转研发。
+        浙大本科，6 年地产项目管理转研发。
       </p>
 
       <dl class="facts" data-reveal data-delay="160">
@@ -446,6 +452,10 @@
         <div class="fact">
           <dt data-i18n="hero.f3.k">英语</dt>
           <dd class="mono">CET-4 <span class="muted">571</span><span class="sep">/</span>CET-6 <span class="muted">482</span><span class="sep">/</span>IELTS <span class="muted">6.5</span></dd>
+        </div>
+        <div class="fact">
+          <dt data-i18n="hero.f5.k">出生年月</dt>
+          <dd class="mono">1996.01</dd>
         </div>
         <div class="fact">
           <dt data-i18n="hero.f4.k">base</dt>
@@ -560,3 +570,11 @@
   <div class="sec-head" data-reveal>
     <div class="sec-num">02 · STACK</div>
     <h2 class="sec-title"><span data-i18n="skills.title">技术栈</span><span class="en" data-i18n="skills.sub">what i build with</span></h2>
+    <div class="sec-meta">// cat ~/.zshrc | grep alias</div>
+  </div>
+
+  <div class="skills">
+    <div class="skill" data-reveal>
+      <div class="sk-h">
+        <span class="sk-idx">01</span>
+        <div class="sk-name"><span data-i18n="s
