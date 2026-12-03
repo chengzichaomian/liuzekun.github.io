@@ -1,6 +1,4 @@
-ured prompts and orchestrated toolchains via Function Calling; built the RAG knowledge base (chunking, embedding, vector store) with vector + keyword hybrid recall and Rerank to raise retrieval precision; used a Planner / Worker multi-agent architecture for test-point extraction and automatic case generation with built-in validation and failure recovery. Led both the AI case-generation and AI auto-review modules into one closed loop.",
-    "p1.b3":"<b>Performance:</b> For million-node test-case tree queries, designed a dual-mode ES lazy-load + MySQL fallback strategy with Redis cache and CountDownLatch concurrency control — query latency down <span class=\"metric\">60%+</span>.",
-    "p1.b4":"<b>Async reporting:</b> Built asynchronous HTML / Excel / PDF / Word report generation with business-domain-isolated thread pools for stability under load.",
+ting:</b> Built asynchronous HTML / Excel / PDF / Word report generation with business-domain-isolated thread pools for stability under load.",
     "p1.b5":"<b>Front-end collaboration:</b> Built the admin console on Angular 20 + ng-zorro integrating bpmn-js workflows, Monaco Editor and ECharts.",
     "p1.f1":"Parse docs","p1.f2":"Generate cases","p1.f3":"AI auto-review","p1.f4":"Export issues",
     "p2.name":"Combat Platform Deployment & Environment Planning",
@@ -23,11 +21,12 @@ ured prompts and orchestrated toolchains via Function Calling; built the RAG kno
     "edu.note":"Project 985 university · QS TOP50. Science training plus hands-on projects — cross-domain learning is what made the transition into software possible.",
     "edu.langNote":"Fluent in reading English technical documentation; comfortable with technical communication in English.",
     "ct.k":"OPEN TO OPPORTUNITIES",
-    "ct.title":"Looking for a backend engineer who <b>gets things shipped</b>?<br>Let's talk.",
+    "ct.title":"Looking for an engineer who <b>gets things shipped</b>?<br>Let's talk.",
     "ct.sub":"Open to Java backend / AI application backend roles. Currently employed and evaluating offers; usually replies within one business day.",
     "cc.ready":"connection ready","cc.copy":"copy","cc.copied":"copied","tel.show":"reveal","tel.copied":"copied","tel.mask":"masked · anti-scrape",
     "cc.k3":"TARGET ROLE","cc.v3":"Java Backend / AI Application Backend · Enterprise backend · LLM apps · RAG / Agent · Microservices",
     "ct.mail":"Email me","ct.call":"Call me","ct.avail":"UTC+8 · Asia/Shanghai",
+    "ct.mailto":"Opening your mail app","ct.mailcopy":"Email copied",
     "foot.top":"Back to top",
     "toast.copied":"Copied to clipboard",
     "hero.f2.full":"Zhejiang University · B.Sc."
@@ -312,7 +311,7 @@ function toast(msg){
   clearTimeout(toastTimer);
   toastTimer = setTimeout(()=>el.classList.remove("on"), 1800);
 }
-async function copyText(text, btn){
+async function copyText(text, btn, silent){
   try {
     await navigator.clipboard.writeText(text);
   } catch(e){
@@ -322,7 +321,8 @@ async function copyText(text, btn){
     try { document.execCommand("copy"); } catch(_){}
     document.body.removeChild(ta);
   }
-  toast(`${t("toast.copied")} · ${text}`);
+  if (silent) toast(`${t("ct.mailcopy") || "邮箱已复制"} · ${text}`);
+  else toast(`${t("toast.copied")} · ${text}`);
   if (btn && btn.classList.contains("copy")){
     const old = btn.textContent;
     btn.textContent = t("cc.copied");
@@ -396,16 +396,26 @@ function revealPhone(btn){
   copyText(pretty, null);
 }
 
-/* mailto: is attached only after a real user gesture. */
-function wireMail(el){
+/* mailto: 在真实点击时触发；直接写 href 会被 rel="nofollow" 之外的脚本改动吞掉，
+   这里保证：无邮件客户端时复制地址并提示，而不是点了没反应。 */
+function wireMail(el, options){
   if (!el) return;
-  el.setAttribute("href", "#");
+  options = options || {};
+  const addr = mailOf(el);
+  el.setAttribute("href", addr ? "mailto:" + addr : "#");
   el.addEventListener("click", e=>{
-    // keep modifier clicks (open in new tab) from doing nothing useful
-    if (e.metaKey || e.ctrlKey || e.shiftKey) return;
-    e.preventDefault();
-    const addr = mailOf(el);
-    if (addr) location.href = "mailto:" + addr;
+    if (!addr) return;
+    if (options.revealFirst && el.classList.contains("mail-reveal")){
+      el.classList.remove("mail-reveal");
+    }
+    try{
+      window.location.href = "mailto:" + addr;
+    }catch(_){}
+    toast(t("ct.mailto") || "正在打开邮件客户端 · " + addr);
+    // 浏览器没有注册邮件客户端时，页面不会跳转；兜底复制地址方便粘贴
+    setTimeout(()=>{
+      if (document.visibilityState === "visible") copyText(addr, null, true);
+    }, 1200);
   });
 }
 
@@ -422,7 +432,7 @@ const mailCopy = document.getElementById("mailCopy");
 if (mailCopy) mailCopy.addEventListener("click", ()=>copyText(mailOf(mailCopy), mailCopy));
 
 const mailLink = document.getElementById("mailLink");
-wireMail(mailLink);
+wireMail(mailLink, {revealFirst: true});
 wireMail(document.getElementById("mailCta"));
 
 const callBtn = document.getElementById("callBtn");
@@ -604,6 +614,27 @@ function init(){
 
   const toTop = document.getElementById("toTop");
   if (toTop) toTop.addEventListener("click", e=>{ e.preventDefault(); window.scrollTo({top:0, behavior: prefersReduced?"auto":"smooth"}); });
+
+  /* floating back-to-top: appears after the first screen, hides near the top */
+  const toTopFloat = document.getElementById("toTopFloat");
+  if (toTopFloat){
+    const back = ()=>window.scrollTo({top:0, behavior: prefersReduced?"auto":"smooth"});
+    toTopFloat.addEventListener("click", back);
+    let shown = null;
+    const sync = ()=>{
+      const y = window.scrollY || 0;
+      const next = y > Math.max(360, window.innerHeight * 0.6);
+      if (next !== shown){
+        shown = next;
+        toTopFloat.classList.toggle("on", next);
+        toTopFloat.setAttribute("aria-hidden", String(!next));
+        toTopFloat.tabIndex = next ? 0 : -1;
+      }
+    };
+    window.addEventListener("scroll", sync, {passive:true});
+    window.addEventListener("resize", sync);
+    sync();
+  }
 
   const hname = document.getElementById("hname");
   if (hname) hname.addEventListener("click", ()=>{
