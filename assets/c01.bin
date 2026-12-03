@@ -1,4 +1,5 @@
---surface);padding:clamp(18px,2.6vw,28px);position:relative;transition:border-color .35s}
+1fr 1fr;gap:clamp(14px,2vw,20px)}
+.card{border:1px solid var(--line);background:var(--surface);padding:clamp(18px,2.6vw,28px);position:relative;transition:border-color .35s}
 .card:hover{border-color:var(--line-2)}
 .card .ck{font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;color:var(--dim);margin-bottom:16px;display:flex;align-items:center;gap:8px}
 .card .ck::before{content:"";width:14px;height:1px;background:var(--accent)}
@@ -415,7 +416,6 @@
       <div class="status" data-reveal data-delay="0">
         <span class="led" aria-hidden="true"></span>
         <b data-i18n="hero.status.b">在职 · 看机会</b>
-        <span data-i18n="hero.status.t">｜期望 26K–40K</span>
       </div>
 
       <h1 class="hname" id="hname" aria-label="刘泽坤 Liu Zekun">
@@ -564,6 +564,4 @@
 
   <div class="skills">
     <div class="skill" data-reveal>
-      <div class="sk-h">
-        <span class="sk-idx">01</span>
-        <div class="sk-name"><span data-i18n="sk1.n">后端 & Java</sp
+      <div class="sk-
