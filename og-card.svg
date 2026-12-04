@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="刘泽坤 · Java / AI 应用后端工程师">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#05080a"/>
+      <stop offset="1" stop-color="#0a1215"/>
+    </linearGradient>
+    <radialGradient id="orb" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#5df0a4" stop-opacity=".26"/>
+      <stop offset=".45" stop-color="#5df0a4" stop-opacity=".07"/>
+      <stop offset="1" stop-color="#5df0a4" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="52" height="52" patternUnits="userSpaceOnUse">
+      <path d="M52 0H0V52" fill="none" stroke="#96b8aa" stroke-opacity=".07" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#5df0a4" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#5df0a4" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+  <circle cx="1010" cy="40" r="430" fill="url(#orb)"/>
+
+  <!-- terminal chrome -->
+  <g font-family="JetBrains Mono, Consolas, monospace" font-size="15" fill="#657870">
+    <circle cx="72" cy="62" r="6" fill="#ff7b6b" fill-opacity=".7"/>
+    <circle cx="94" cy="62" r="6" fill="#e8c46a" fill-opacity=".7"/>
+    <circle cx="116" cy="62" r="6" fill="#5df0a4" fill-opacity=".7"/>
+    <text x="146" y="68" letter-spacing="1">zekun@liuzekun-dev: ~/resume</text>
+  </g>
+  <rect x="72" y="92" width="1056" height="1" fill="#96b8aa" fill-opacity=".14"/>
+
+  <!-- kicker -->
+  <g font-family="JetBrains Mono, Consolas, monospace" font-size="17" fill="#5df0a4" letter-spacing="3">
+    <text x="72" y="168">$ whoami</text>
+  </g>
+
+  <!-- name -->
+  <text x="68" y="286" font-family="Noto Sans SC, PingFang SC, Microsoft YaHei, sans-serif"
+        font-size="104" font-weight="700" fill="#eaf6f0" letter-spacing="2">刘泽坤</text>
+  <text x="360" y="248" font-family="JetBrains Mono, Consolas, monospace"
+        font-size="30" fill="#9db0a8" letter-spacing="4">Liu Zekun</text>
+
+  <!-- role -->
+  <rect x="72" y="322" width="9" height="42" fill="#5df0a4"/>
+  <text x="100" y="356" font-family="Noto Sans SC, PingFang SC, Microsoft YaHei, sans-serif"
+        font-size="40" font-weight="500" fill="#d9e4df">Java / AI 应用后端工程师</text>
+
+  <!-- highlights -->
+  <g font-family="Noto Sans SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="24" fill="#9db0a8">
+    <text x="72" y="424">全栈工程师 · 3 年研发 + 6 年项目管理 · 浙江大学本科</text>
+    <text x="72" y="466" fill="#7f938a">微服务架构 · RAG / Multi-Agent 工程化 · 百万级查询提速 60%+</text>
+  </g>
+
+  <!-- tags -->
+  <g font-family="JetBrains Mono, Consolas, monospace" font-size="18" fill="#5df0a4">
+    <rect x="72" y="506" width="118" height="38" rx="4" fill="#5df0a4" fill-opacity=".08" stroke="#5df0a4" stroke-opacity=".32"/>
+    <text x="90" y="531">Java 21</text>
+    <rect x="200" y="506" width="152" height="38" rx="4" fill="#5df0a4" fill-opacity=".08" stroke="#5df0a4" stroke-opacity=".32"/>
+    <text x="218" y="531">Spring Cloud</text>
+    <rect x="362" y="506" width="92" height="38" rx="4" fill="#5df0a4" fill-opacity=".08" stroke="#5df0a4" stroke-opacity=".32"/>
+    <text x="380" y="531">RAG</text>
+    <rect x="464" y="506" width="168" height="38" rx="4" fill="#5df0a4" fill-opacity=".08" stroke="#5df0a4" stroke-opacity=".32"/>
+    <text x="482" y="531">Multi-Agent</text>
+  </g>
+
+  <rect x="72" y="580" width="1056" height="1" fill="url(#fade)"/>
+  <g font-family="JetBrains Mono, Consolas, monospace" font-size="15" fill="#41514b" letter-spacing="2">
+    <text x="72" y="612">resume · online</text>
+    <text x="1128" y="612" text-anchor="end">›_ built with curl &amp; caffeine</text>
+  </g>
+</svg>
