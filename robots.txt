@@ -8,4 +8,4 @@ Disallow: /
 User-agent: PetalBot
 Disallow: /
 
-Sitemap: https://chengzichaomian.github.io/liuzekun.github.io/sitemap.xml
+Sitemap: https://liuzekun-dev.github.io/sitemap.xml
