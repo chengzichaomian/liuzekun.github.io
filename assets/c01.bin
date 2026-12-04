@@ -1,24 +1,4 @@
-.2vw,23px);font-weight:500;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
-.edu-school .en{font-family:var(--mono);font-size:11px;color:var(--dim);letter-spacing:.04em;font-weight:400}
-.edu-line{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;font-family:var(--mono);font-size:11.5px;color:var(--text-2)}
-.edu-line span{border:1px solid var(--line-2);border-radius:3px;padding:2px 8px}
-.edu-meta{margin-top:14px;color:var(--text-2);font-size:13.5px}
-.cert-list{display:grid;gap:0}
-.cert{display:grid;grid-template-columns:1fr auto;gap:12px;padding:11px 0;border-bottom:1px dashed rgba(150,184,170,.1);align-items:center}
-.cert:last-child{border-bottom:0}
-.cert .nm{font-family:var(--mono);font-size:12.5px;color:var(--text)}
-.cert .sc{font-family:var(--mono);font-size:12.5px;color:var(--accent)}
-.cert-bar{height:2px;background:rgba(255,255,255,.05);border-radius:2px;overflow:hidden;grid-column:1/-1;margin-top:-6px}
-.cert-bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--accent),rgba(93,240,164,.25));transition:width 1.1s var(--ease)}
-.in .cert-bar i{width:var(--w)}
-
-/* ============================================================
-   SPECTRUM (scrolling marquee)
-   ============================================================ */
-.marquee{overflow:hidden;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:rgba(8,12,15,.6);position:relative;padding:14px 0}
-.marquee::before,.marquee::after{content:"";position:absolute;top:0;bottom:0;width:110px;z-index:2;pointer-events:none}
-.marquee::before{left:0;background:linear-gradient(90deg,var(--bg),transparent)}
-.marquee::after{right:0;background:linear-gradient(270deg,var(--bg),transparent)}
+background:linear-gradient(270deg,var(--bg),transparent)}
 .mq-track{display:flex;gap:0;width:max-content;animation:mq 48s linear infinite}
 .marquee:hover .mq-track{animation-play-state:paused}
 .mq-track span{font-family:var(--mono);font-size:12px;letter-spacing:.06em;color:var(--dim);padding:0 18px;position:relative;white-space:nowrap}
@@ -516,65 +496,4 @@
       <p data-i18n="about.p2">复合背景带来的不是「跨行」标签，而是更强的需求理解、跨团队协作与交付把控：知道系统要服务于谁、卡点在哪、怎么在版本截止前把复杂问题拆小并上线。</p>
       <div class="gh">
         <a class="gh-link" href="https://github.com/chengzichaomian" target="_blank" rel="noopener noreferrer" data-i18n-aria="about.gh.aria" aria-label="在 GitHub 打开我的主页">
-          <svg class="gh-ico" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
-          <span>github.com<span class="gh-at">/</span><span class="gh-h">chengzichaomian</span></span>
-          <svg class="gh-ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4 10 14"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>
-        </a>
-      </div>
-      <div class="timeline-wrap">
-        <div class="timeline-mini">
-          <div class="tl"><span class="yr">2013 — 2017</span><span class="ev" data-i18n="about.t1.e">浙江大学 · 本科 · 动物医学</span><span class="meta">edu</span></div>
-          <div class="tl"><span class="yr">2017 — 2023</span><span class="ev" data-i18n-html="about.t2.e">恒大地产 · 项目营销管理</span><span class="meta">pm</span></div>
-          <div class="tl"><span class="yr">2024 — now</span><span class="ev" data-i18n-html="about.t3.e"><b>华为技术有限公司</b> · 全栈工程师</span><span class="meta">dev</span></div>
-        </div>
-      </div>
-    </div>
-
-    <div class="stats" data-reveal data-delay="80">
-      <div class="stat">
-        <span class="sc">[01]</span>
-        <div class="n"><span data-count="450" data-suffix="+">0</span></div>
-        <div class="l" data-i18n="st1">合并请求 MR</div>
-      </div>
-      <div class="stat">
-        <span class="sc">[02]</span>
-        <div class="n"><span data-count="3" data-suffix="w+">0</span></div>
-        <div class="l" data-i18n="st2">有效代码行</div>
-      </div>
-      <div class="stat">
-        <span class="sc">[03]</span>
-        <div class="n"><span data-count="13">0</span></div>
-        <div class="l" data-i18n="st3">微服务模块架构</div>
-      </div>
-      <div class="stat">
-        <span class="sc">[04]</span>
-        <div class="n"><span data-count="60" data-suffix="%">0</span><i>↑</i></div>
-        <div class="l" data-i18n="st4">查询耗时下降</div>
-      </div>
-      <div class="stat">
-        <span class="sc">[05]</span>
-        <div class="n"><span data-count="182">0</span></div>
-        <div class="l" data-i18n="st5">闭环业务单</div>
-      </div>
-      <div class="stat">
-        <span class="sc">[06]</span>
-        <div class="n"><span data-count="22">0</span></div>
-        <div class="l" data-i18n="st6">技术方案 / 沉淀文档</div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ SKILLS ============ -->
-<section class="sec wrap" id="skills">
-  <div class="sec-head" data-reveal>
-    <div class="sec-num">02 · STACK</div>
-    <h2 class="sec-title"><span data-i18n="skills.title">技术栈</span><span class="en" data-i18n="skills.sub">what i build with</span></h2>
-    <div class="sec-meta">// cat ~/.zshrc | grep alias</div>
-  </div>
-
-  <div class="skills">
-    <div class="skill" data-reveal>
-      <div class="sk-h">
-        <span class="sk-idx">01</span>
-        <div class="sk-name"><span data-i18n="s
+          <svg class="gh-ico" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82
