@@ -509,4 +509,4 @@ section.sec:first-of-type{border-top:0}
 .marquee::before,.marquee::after{content:"";position:absolute;top:0;bottom:0;width:110px;z-index:2;pointer-events:none}
 .marquee::before{left:0;background:linear-gradient(90deg,var(--bg),transparent)}
 .marquee::after{right:0;background:linear-gradient(270deg,var(--bg),transparent)}
-.mq-track{display:flex;gap:0;width:max-content
+.mq-track{display:flex;gap

@@ -1,4 +1,5 @@
-d multi-party collaboration — able to own requirement breakdown, scheduling and delivery control.",
+am communication and a <b>results-first</b> mindset;",
+    "job2.b2":"Adapted quickly to software R&D project management and multi-party collaboration — able to own requirement breakdown, scheduling and delivery control.",
     "p1.name":"isoft Test Management Platform","p1.tag":"FLAGSHIP",
     "p1.desc":"Enterprise test lifecycle management platform serving multiple Huawei telecom product lines; microservice architecture handling tens of thousands of test business records per day.",
     "p1.b1":"<b>Architecture:</b> Built <em>13 microservice modules</em> on Spring Cloud (Eureka / Config / OpenFeign) with Java 21 + MyBatis + GaussDB / MariaDB across test-case, defect and report business domains; built an XML-driven state-machine defect workflow engine and two-way defect sync with external DTS / iCare systems.",

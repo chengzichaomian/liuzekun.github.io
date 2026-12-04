@@ -1,4 +1,4 @@
-lass="tag">性能调优</span></div>
+
       </div>
     </div>
 
@@ -369,5 +369,4 @@ const I18N = {
     "work.title":"Work experience","work.sub":"git log --career",
     "job1.co":"Huawei Technologies","job1.role":"Full-stack Engineer","job1.sub":"Enterprise business platforms, microservices and AI application modules — spanning backend architecture, performance tuning and SDK internals.",
     "job2.co":"Evergrande Real Estate","job2.role":"Project Marketing Manager","job2.loc":"6 yrs","job2.sub":"Owned full-lifecycle marketing planning for real-estate projects, cross-department resource coordination and vendor management; used data analysis to optimize strategy and lift conversion.",
-    "job2.b1":"Built strength in driving large projects, risk control, cross-team communication and a <b>results-first</b> mindset;",
-    "job2.b2":"Adapted quickly to software R&D project management an
+    "job2.b1":"Built strength in driving large projects, risk control, cross-te

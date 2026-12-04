@@ -1,4 +1,4 @@
-;animation:mq 48s linear infinite}
+:0;width:max-content;animation:mq 48s linear infinite}
 .marquee:hover .mq-track{animation-play-state:paused}
 .mq-track span{font-family:var(--mono);font-size:12px;letter-spacing:.06em;color:var(--dim);padding:0 18px;position:relative;white-space:nowrap}
 .mq-track span::after{content:"/";position:absolute;right:-3px;color:var(--dim-2)}
@@ -585,4 +585,4 @@
       </div>
       <div>
         <p class="sk-text" data-i18n-html="sk3.t">Redis、消息队列、Elasticsearch；Docker、K8s、Linux；CI/CD、Git、Maven；擅长<strong>高并发场景性能调优</strong>、缓存设计、分布式问题排查。</p>
-        <div class="tags"><span class="tag">Redis</span><span class="tag">消息队列</span><span class="tag">Elasticsearch</span><span class="tag">Docker</span><span class="tag">K8s</span><span class="tag">Linux</span><span class="tag">CI/CD</span><span class="tag">Maven</span><span c
+        <div class="tags"><span class="tag">Redis</span><span class="tag">消息队列</span><span class="tag">Elasticsearch</span><span class="tag">Docker</span><span class="tag">K8s</span><span class="tag">Linux</span><span class="tag">CI/CD</span><span class="tag">Maven</span><span class="tag">性能调优</span></div>
