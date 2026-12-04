@@ -1,6 +1,4 @@
-gradient(90deg,var(--bg),transparent)}
-.marquee::after{right:0;background:linear-gradient(270deg,var(--bg),transparent)}
-.mq-track{display:flex;gap:0;width:max-content;animation:mq 48s linear infinite}
+;animation:mq 48s linear infinite}
 .marquee:hover .mq-track{animation-play-state:paused}
 .mq-track span{font-family:var(--mono);font-size:12px;letter-spacing:.06em;color:var(--dim);padding:0 18px;position:relative;white-space:nowrap}
 .mq-track span::after{content:"/";position:absolute;right:-3px;color:var(--dim-2)}
@@ -496,9 +494,9 @@ gradient(90deg,var(--bg),transparent)}
       <p data-i18n="about.p1">在华为，我负责企业级业务平台、微服务与 AI 应用模块的研发：既做架构设计与性能优化，也做 iOS SDK 底层开发与前端联调。目前主导 isoft 测试管理平台的 AI 辅助用例生成与 AI 自动评审模块，把「文档解析 → 用例生成 → AI 评审 → 问题导出」串成闭环。</p>
       <p data-i18n="about.p2">复合背景带来的不是「跨行」标签，而是更强的需求理解、跨团队协作与交付把控：知道系统要服务于谁、卡点在哪、怎么在版本截止前把复杂问题拆小并上线。</p>
       <div class="gh">
-        <a class="gh-link" href="https://github.com/chengzichaomian" target="_blank" rel="noopener noreferrer" data-i18n-aria="about.gh.aria" aria-label="在 GitHub 打开我的主页">
+        <a class="gh-link" href="https://github.com/liuzekun-dev" target="_blank" rel="noopener noreferrer" data-i18n-aria="about.gh.aria" aria-label="在 GitHub 打开我的主页">
           <svg class="gh-ico" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
-          <span>github.com<span class="gh-at">/</span><span class="gh-h">chengzichaomian</span></span>
+          <span>github.com<span class="gh-at">/</span><span class="gh-h">liuzekun-dev</span></span>
           <svg class="gh-ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4 10 14"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>
         </a>
       </div>
@@ -587,4 +585,4 @@ gradient(90deg,var(--bg),transparent)}
       </div>
       <div>
         <p class="sk-text" data-i18n-html="sk3.t">Redis、消息队列、Elasticsearch；Docker、K8s、Linux；CI/CD、Git、Maven；擅长<strong>高并发场景性能调优</strong>、缓存设计、分布式问题排查。</p>
-        <div class="tags"><span class="tag">Redis</span><span class="tag">消息队列</span><span class="tag">Elasticsearch</span><span class="tag">Docker</span><span class="tag">K8s</span><span class="tag">Linux</span><
+        <div class="tags"><span class="tag">Redis</span><span class="tag">消息队列</span><span class="tag">Elasticsearch</span><span class="tag">Docker</span><span class="tag">K8s</span><span class="tag">Linux</span><span class="tag">CI/CD</span><span class="tag">Maven</span><span c

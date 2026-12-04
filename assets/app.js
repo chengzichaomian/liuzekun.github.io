@@ -4,7 +4,7 @@ var PARTS=["assets/c00.bin", "assets/c01.bin", "assets/c02.bin", "assets/c03.bin
 /* 期望的总字节数，仅用于健康检查（软校验）：
    分片实际总长与 TOTAL 不一致时只在 console 里告警，仍然照常渲染页面，
    避免因忘记同步该常量而导致整页白屏。 */
-var TOTAL=125121;
+var TOTAL=127044;
 function run(bytes){
   var txt=new TextDecoder("utf-8").decode(bytes);
   document.open();
@@ -16,7 +16,7 @@ function fail(msg){
 }
 var done=0,pieces=[];
 PARTS.forEach(function(url,i){
-  fetch(url+"?v=4").then(function(res){
+  fetch(url+"?v=5").then(function(res){
     if(!res.ok){throw new Error(url+" HTTP "+res.status);}
     return res.arrayBuffer();
   }).then(function(buf){
