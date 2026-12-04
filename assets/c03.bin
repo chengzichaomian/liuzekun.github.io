@@ -499,4 +499,160 @@ function buildCommands(){
     mk("COPY", L?"Mobile (click to reveal)":"手机号（点击显示）", L?"privacy":"隐私保护", ()=>{closePal(); revealPhone(null);}),
     mk("COPY", L?"Email":"邮箱", L?"tap to copy":"点击复制", ()=>{closePal();copyText(mailOf(document.getElementById("mailCopy"))||("1875"+"1884"+"863"+"@"+"163.com"),null);}),
     mk("LANG", L?"Switch to 中文":"Switch to English", L?"zh":"en", ()=>{closePal(); if((L?"zh":"en")!==lang) applyLang(L?"zh":"en", true);}),
-    mk("ACTION", L?"Send email":"发邮件", "mailto", ()=>{closePal(); location.href="mailto:"+(mailOf(document.getElementById("mailCopy"))||("1875"+"1884"+"863"+"@"+"163.c
+    mk("ACTION", L?"Send email":"发邮件", "mailto", ()=>{closePal(); location.href="mailto:"+(mailOf(document.getElementById("mailCopy"))||("1875"+"1884"+"863"+"@"+"163.com"));}),
+    mk("ACTION", L?"Export resume":"简历原文", "resume", ()=>{
+      closePal();
+      toast(L?"Ask via email for the original .docx":"请通过邮箱索取原始简历 .docx");
+    }),
+    mk("ACTION", L?"Toggle job cards":"展开/收起经历", "accordion", ()=>{
+      closePal();
+      document.querySelectorAll(".job").forEach(j=>{
+        const open = j.classList.toggle("open");
+        const h = j.querySelector(".job-head"); if (h) h.setAttribute("aria-expanded", String(open));
+      });
+    })
+  ];
+}
+
+function renderPalette(q){
+  if (!palList) return;
+  palQuery = q || "";
+  const all = buildCommands();
+  const qq = (palQuery||"").toLowerCase().trim();
+  const list = all.filter(c => !qq || (c.title+" "+c.head+" "+c.hint).toLowerCase().includes(qq));
+  palList.innerHTML = "";
+  if (!list.length){
+    const d = document.createElement("div");
+    d.className = "pal-empty"; d.textContent = t("pal.empty") + " · " + qq;
+    palList.appendChild(d);
+    return;
+  }
+  palSel = Math.min(palSel, list.length-1);
+  list.forEach((c, i)=>{
+    const row = document.createElement("div");
+    row.className = "pal-item";
+    row.setAttribute("role","option");
+    row.setAttribute("aria-selected", String(i===palSel));
+    row.innerHTML = `<span class="hd">${esc(c.head)}</span><span class="tx"><b>${esc(c.title)}</b><i>${esc(c.hint)}</i></span><span class="go">↵</span>`;
+    row.addEventListener("click", c.run);
+    row.addEventListener("mousemove", ()=>{ if (palSel!==i){ palSel=i; markSel(); } });
+    palList.appendChild(row);
+  });
+  palSel = Math.min(palSel, list.length-1);
+  markSel();
+  function markSel(){
+    [...palList.children].forEach((el, i)=>el.setAttribute("aria-selected", String(i===palSel)));
+  }
+}
+function openPal(){
+  if (!palEl) return;
+  palEl.hidden = false;
+  requestAnimationFrame(()=>palEl.classList.add("on"));
+  palSel = 0; renderPalette(""); 
+  if (palInput){ palInput.value=""; setTimeout(()=>palInput.focus(), 40); }
+}
+function closePal(){
+  if (!palEl) return;
+  palEl.classList.remove("on");
+  setTimeout(()=>{ palEl.hidden = true; }, 220);
+}
+if (palInput){
+  palInput.addEventListener("input", ()=>{ palSel=0; renderPalette(palInput.value); });
+  palInput.addEventListener("keydown", e=>{
+    const n = palList.children.length;
+    if (e.key === "ArrowDown"){ e.preventDefault(); palSel = (palSel+1)%Math.max(n,1); renderPalette(palQuery); palSel = Math.min(palSel, n-1); renderPalette(palQuery); }
+    if (e.key === "ArrowUp"){ e.preventDefault(); palSel = (palSel-1+n)%Math.max(n,1); renderPalette(palQuery); }
+    if (e.key === "Enter"){
+      e.preventDefault();
+      const rows = [...palList.querySelectorAll(".pal-item")];
+      const sel = palList.querySelector('[aria-selected="true"]');
+      const idx = rows.indexOf(sel);
+      const cmds = buildCommands().filter(c=>{const qq=palQuery.toLowerCase().trim(); return !qq || (c.title+" "+c.head+" "+c.hint).toLowerCase().includes(qq);});
+      if (cmds[idx]) cmds[idx].run();
+    }
+  });
+}
+if (palEl) palEl.addEventListener("click", e=>{ if (e.target === palEl) closePal(); });
+const palBtn = document.getElementById("palBtn");
+if (palBtn) palBtn.addEventListener("click", ()=>{ palEl && !palEl.hidden ? closePal() : openPal(); });
+
+/* keyboard shortcuts */
+document.addEventListener("keydown", e=>{
+  const meta = e.metaKey || e.ctrlKey;
+  if (meta && (e.key === "k" || e.key === "K")){ e.preventDefault(); (palEl && !palEl.hidden) ? closePal() : openPal(); return; }
+  if (e.key === "Escape" && palEl && !palEl.hidden){ closePal(); return; }
+  const tag = (e.target && e.target.tagName) || "";
+  if (e.key === "/" && !meta && tag !== "INPUT" && tag !== "TEXTAREA"){ e.preventDefault(); openPal(); }
+  if (meta && (e.key === "l" || e.key === "L")){ e.preventDefault(); applyLang(lang === "zh" ? "en" : "zh", true); }
+});
+
+/* ============================================================
+   INIT
+   ============================================================ */
+function init(){
+  const yEl = document.getElementById("year");
+  if (yEl) yEl.textContent = String(new Date().getFullYear());
+
+  bindAccordions();
+  bindScroll();
+  observeReveals();
+  observeCounts();
+  renderMarquee();
+  renderPalette("");
+
+  // apply stored/preferred language (also kicks off terminal typing)
+  const docLangAttr = document.documentElement.getAttribute("lang") || "";
+  const initial = /^en/i.test(docLangAttr) ? "en" : "zh";
+  applyLang(lang, false);
+  if (lang !== initial){
+    // ensure the DOM reflects the chosen language on first paint too
+  }
+
+  // dimensions of reveals inside collapsed panels
+  document.querySelectorAll(".job").forEach(j=>{
+    const inPanel = j.querySelector("[data-reveal]");
+  });
+
+  // re-observe reveals after language swaps that recreate nodes
+  document.addEventListener("lang:applied", ()=>observeReveals());
+
+  // re-run reveal observation if something lazy-loads
+  window.addEventListener("load", ()=>{ observeReveals(); });
+
+  const toTop = document.getElementById("toTop");
+  if (toTop) toTop.addEventListener("click", e=>{ e.preventDefault(); window.scrollTo({top:0, behavior: prefersReduced?"auto":"smooth"}); });
+
+  /* floating back-to-top: appears after the first screen, hides near the top */
+  const toTopFloat = document.getElementById("toTopFloat");
+  if (toTopFloat){
+    const back = ()=>window.scrollTo({top:0, behavior: prefersReduced?"auto":"smooth"});
+    toTopFloat.addEventListener("click", back);
+    let shown = null;
+    const sync = ()=>{
+      const y = window.scrollY || 0;
+      const next = y > Math.max(360, window.innerHeight * 0.6);
+      if (next !== shown){
+        shown = next;
+        toTopFloat.classList.toggle("on", next);
+        toTopFloat.setAttribute("aria-hidden", String(!next));
+        toTopFloat.tabIndex = next ? 0 : -1;
+      }
+    };
+    window.addEventListener("scroll", sync, {passive:true});
+    window.addEventListener("resize", sync);
+    sync();
+  }
+
+  const hname = document.getElementById("hname");
+  if (hname) hname.addEventListener("click", ()=>{
+    const el = hname.querySelector(".cap");
+    if (!el) return;
+    el.style.color = "var(--accent)";
+    setTimeout(()=>{ el.style.color = ""; }, 500);
+  });
+}
+init();
+})();
+</script>
+</body>
+</html>
